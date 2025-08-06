@@ -1,0 +1,21 @@
+{
+  "name": "tareon",
+  "version": "1.0.0",
+  "description": "Un sistema simple y potente para que cualquier usuario pueda llevar el control de sus pendientes, enfocado en la productividad y la simplicidad.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "Nodejs",
+    "express",
+    "JWT"
+  ],
+  "author": "Juan Alejandro, Carlos Martinez, David Melendez",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.0"
+  }
+}
